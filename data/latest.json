@@ -4,14 +4,14 @@
       "author_identity": "public_profile_link_lower_bound",
       "code": "幸福蛋",
       "code_normalized": "幸福蛋",
-      "comment_count": 51,
+      "comment_count": 64,
       "distinct_author_count": 7,
-      "evidence": "公开讨论共 51 条评论；规范化后有 11 条答案一致，至少 7 个公开用户链接支持。",
+      "evidence": "公开讨论共 64 条评论；规范化后有 13 条答案一致，至少 7 个公开用户链接支持。",
       "extraction_method": "discussion_widget_consensus_v1",
       "freshness": "current_month",
       "kind": "comment_consensus",
-      "loaded_comment_count": 51,
-      "matching_comment_count": 11,
+      "loaded_comment_count": 64,
+      "matching_comment_count": 13,
       "matching_comment_id_sample": [
         1013814,
         1013929,
@@ -29,16 +29,16 @@
   "discussion_runs": [
     {
       "available": true,
-      "comment_count": 51,
+      "comment_count": 64,
       "consensus": [
         {
           "code": "幸福蛋",
           "distinct_author_count": 7,
-          "matching_comment_count": 11
+          "matching_comment_count": 13
         }
       ],
       "error": null,
-      "loaded_count": 51,
+      "loaded_count": 64,
       "pages": 2,
       "post_id": 472,
       "source_url": "https://t.me/pokemon521/472",
@@ -70,7 +70,7 @@
   },
   "historical_signal_count": 8,
   "latest_relevant_post": {
-    "evidence": "公开讨论共 51 条评论；规范化后有 11 条答案一致，至少 7 个公开用户链接支持。",
+    "evidence": "公开讨论共 64 条评论；规范化后有 13 条答案一致，至少 7 个公开用户链接支持。",
     "freshness": "current_month",
     "media_urls": [],
     "post_id": 472,
@@ -82,7 +82,7 @@
     "candidate": "幸福蛋",
     "locked_at": null,
     "month": "2026-12",
-    "observations": 1,
+    "observations": 2,
     "required_observations": 3,
     "status": "observing"
   },
