@@ -139,9 +139,10 @@
       "candidate": "幸福蛋",
       "distinct_author_count": 7,
       "last_checked_at": "2026-12-01T16:06:41+00:00",
-      "last_observed_at": "2026-12-03T18:10:10+00:00",
+      "last_observed_at": "2026-12-04T10:15:22+00:00",
+      "locked_at": "2026-12-04T10:15:22+00:00",
       "matching_comment_count": 13,
-      "observations": 2,
+      "observations": 3,
       "run_observations": [
         {
           "candidate": "幸福蛋",
@@ -156,10 +157,17 @@
           "matching_comment_count": 13,
           "observed_at": "2026-12-03T18:10:10+00:00",
           "post_id": 472
+        },
+        {
+          "candidate": "幸福蛋",
+          "distinct_author_count": 7,
+          "matching_comment_count": 13,
+          "observed_at": "2026-12-04T10:15:22+00:00",
+          "post_id": 472
         }
       ],
       "source_post_id": 472,
-      "status": "observing"
+      "status": "locked"
     }
   },
   "schema_version": 1

@@ -4,13 +4,13 @@
       "author_identity": "public_profile_link_lower_bound",
       "code": "幸福蛋",
       "code_normalized": "幸福蛋",
-      "comment_count": 64,
+      "comment_count": 66,
       "distinct_author_count": 7,
-      "evidence": "公开讨论共 64 条评论；规范化后有 13 条答案一致，至少 7 个公开用户链接支持。",
+      "evidence": "公开讨论共 66 条评论；规范化后有 13 条答案一致，至少 7 个公开用户链接支持。",
       "extraction_method": "discussion_widget_consensus_v1",
       "freshness": "current_month",
       "kind": "comment_consensus",
-      "loaded_comment_count": 64,
+      "loaded_comment_count": 66,
       "matching_comment_count": 13,
       "matching_comment_id_sample": [
         1013814,
@@ -29,7 +29,7 @@
   "discussion_runs": [
     {
       "available": true,
-      "comment_count": 64,
+      "comment_count": 66,
       "consensus": [
         {
           "code": "幸福蛋",
@@ -38,7 +38,7 @@
         }
       ],
       "error": null,
-      "loaded_count": 64,
+      "loaded_count": 66,
       "pages": 2,
       "post_id": 472,
       "source_url": "https://t.me/pokemon521/472",
@@ -70,7 +70,7 @@
   },
   "historical_signal_count": 8,
   "latest_relevant_post": {
-    "evidence": "公开讨论共 64 条评论；规范化后有 13 条答案一致，至少 7 个公开用户链接支持。",
+    "evidence": "公开讨论共 66 条评论；规范化后有 13 条答案一致，至少 7 个公开用户链接支持。",
     "freshness": "current_month",
     "media_urls": [],
     "post_id": 472,
@@ -80,11 +80,11 @@
   },
   "lock": {
     "candidate": "幸福蛋",
-    "locked_at": null,
+    "locked_at": "2026-12-04T10:15:22+00:00",
     "month": "2026-12",
-    "observations": 2,
+    "observations": 3,
     "required_observations": 3,
-    "status": "observing"
+    "status": "locked"
   },
   "manual_review": [],
   "non_goals": [
@@ -93,7 +93,7 @@
     "no OCR or image guessing",
     "no coupon validation, order creation, or redemption"
   ],
-  "scanned_message_count": 89,
+  "scanned_message_count": 91,
   "schema_version": 2,
   "source": {
     "access": "anonymous_public_history_and_discussion_widget",
@@ -101,5 +101,5 @@
     "extraction": "rules_v2_public_discussion_consensus",
     "history_url": "https://t.me/s/pokemon521"
   },
-  "status": "comment_candidates"
+  "status": "locked"
 }
